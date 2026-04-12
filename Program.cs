@@ -16,5 +16,13 @@ class Program
         double promedio = (nota1 * 0.10) + (nota2 * 0.20) + (nota3 * 0.30) +
         (nota4 * 0.40);
         Console.WriteLine($"El promedio ponderado es: {promedio}");
+        if (promedio >= 12)
+        {
+            Console.WriteLine("Estado: Aprobado");
+        }
+        else
+        {
+            Console.WriteLine("Estado: Reprobado");
+        }
     }
 }
